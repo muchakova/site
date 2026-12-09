@@ -34,7 +34,12 @@ The site is in Bulgarian at the root and in English under /en/; every page links
 - LoopForge, a music loop studio in the browser (pet project): https://muchakova.github.io/looper/
 - RSS: https://muchakova.com/feed.xml (Bulgarian) · https://muchakova.com/en/feed.xml (English)
 
-## Blog articles (35)
+## Blog articles (36)
+
+### Къде са криптоактивите ви през 2027 г.? 15-те най-големи криптоборси без лиценз по MiCA и скритите рискове за инвеститорите в ЕС / Where Are Your Crypto Assets in 2027? The 15 Largest Crypto Exchanges Without a MiCA Licence and the Hidden Risks for EU Investors
+- URL: https://muchakova.com/blog/kriptoborsi-bez-licenz-mica-2027.html · English: https://muchakova.com/en/blog/kriptoborsi-bez-licenz-mica-2027.html
+- Date: 2026-12-09
+- Topics: MiCA transitional period end 1 July 2026, unlicensed crypto exchanges in the EU, ESMA Interim MiCA Register, Binance, Bitget, MEXC, HTX, Bitfinex, Upbit, Bithumb, Deribit, BitMEX, Phemex, BitMart, LBank, XT.com, CoinEx, Poloniex, reverse solicitation, dual-brand trap Bybit EU KuCoin EU, USDT custody cutoff 8 January 2027, Travel Rule, DAC8, self-custody, 7-step action plan
 
 ### DAC8 без паника: какво трябва да направят лицензираните ДУКА, кандидатите за лиценз и VASP-овете, които спряха дейност / DAC8 Without Panic: What Licensed CASPs, Licence Applicants and VASPs That Have Ceased Operations Need to Do
 - URL: https://muchakova.com/blog/dac8-bez-panika-duka-vasp.html · English: https://muchakova.com/en/blog/dac8-bez-panika-duka-vasp.html

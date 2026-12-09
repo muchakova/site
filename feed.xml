@@ -6,7 +6,15 @@
     <atom:link href="https://muchakova.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Статии за данъци, инвестиции, крипто и ДДС от Марина Мучакова, данъчен консултант.</description>
     <language>bg</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Къде са криптоактивите ви през 2027 г.? 15-те най-големи криптоборси без лиценз по MiCA и скритите рискове за инвеститорите в ЕС</title>
+      <link>https://muchakova.com/blog/kriptoborsi-bez-licenz-mica-2027.html</link>
+      <guid isPermaLink="true">https://muchakova.com/blog/kriptoborsi-bez-licenz-mica-2027.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>MiCA</category>
+      <description>Преходният период по MiCA приключи. Преглед на 15-те най-големи световни криптоборси без лиценз в ЕС, таксите и закриването на сметки, краят на USDT в регулираните борси, DAC8 и какво да направите с активите си преди 2027 г.</description>
+    </item>
     <item>
       <title>DAC8 без паника: какво трябва да направят лицензираните ДУКА, кандидатите за лиценз и VASP-овете, които спряха дейност</title>
       <link>https://muchakova.com/blog/dac8-bez-panika-duka-vasp.html</link>

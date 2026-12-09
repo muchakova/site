@@ -6,7 +6,15 @@
     <atom:link href="https://muchakova.com/en/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on tax, investing, crypto and VAT by Marina Muchakova, tax consultant.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Where Are Your Crypto Assets in 2027? The 15 Largest Crypto Exchanges Without a MiCA Licence and the Hidden Risks for EU Investors</title>
+      <link>https://muchakova.com/en/blog/kriptoborsi-bez-licenz-mica-2027.html</link>
+      <guid isPermaLink="true">https://muchakova.com/en/blog/kriptoborsi-bez-licenz-mica-2027.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>MiCA</category>
+      <description>The MiCA transitional period is over. A review of the 15 largest global crypto exchanges without an EU licence, the fees and account closures, the end of USDT on regulated venues, DAC8 and what to do with your assets before 2027.</description>
+    </item>
     <item>
       <title>DAC8 Without Panic: What Licensed CASPs, Licence Applicants and VASPs That Have Ceased Operations Need to Do</title>
       <link>https://muchakova.com/en/blog/dac8-bez-panika-duka-vasp.html</link>
