@@ -34,7 +34,12 @@ The site is in Bulgarian at the root and in English under /en/; every page links
 - LoopForge, a music loop studio in the browser (pet project): https://muchakova.github.io/looper/
 - RSS: https://muchakova.com/feed.xml (Bulgarian) · https://muchakova.com/en/feed.xml (English)
 
-## Blog articles (36)
+## Blog articles (37)
+
+### Новият чл. 97г от ЗДДС: Ти флипваш на зелено, а НАП те съблича по гащи / The New Article 97g of the VAT Act: You Flip Off-Plan, the NRA Strips You Down to Your Underpants
+- URL: https://muchakova.com/blog/chl-97g-zdds-flip-na-zeleno.html · English: https://muchakova.com/en/blog/chl-97g-zdds-flip-na-zeleno.html
+- Date: 2026-12-10
+- Topics: Bulgarian VAT Act Article 97g from 1 January 2027, mandatory VAT registration before selling new buildings and regulated land plots (UPI), 7 days before chargeability, advance payments and stop deposits, off-plan flipping and tripartite assignment of preliminary contracts, input VAT under Article 74(5), Article 168v turnover and the EUR 60,000 threshold, Article 177 joint liability, freelancers selling a home, CJEU case law
 
 ### Къде са криптоактивите ви през 2027 г.? 15-те най-големи криптоборси без лиценз по MiCA и скритите рискове за инвеститорите в ЕС / Where Are Your Crypto Assets in 2027? The 15 Largest Crypto Exchanges Without a MiCA Licence and the Hidden Risks for EU Investors
 - URL: https://muchakova.com/blog/kriptoborsi-bez-licenz-mica-2027.html · English: https://muchakova.com/en/blog/kriptoborsi-bez-licenz-mica-2027.html
