@@ -34,7 +34,12 @@ The site is in Bulgarian at the root and in English under /en/; every page links
 - LoopForge, a music loop studio in the browser (pet project): https://muchakova.github.io/looper/
 - RSS: https://muchakova.com/feed.xml (Bulgarian) · https://muchakova.com/en/feed.xml (English)
 
-## Blog articles (37)
+## Blog articles (38)
+
+### Чл. 97г ЗДДС отвъд новите сгради / Article 97g of the VAT Act: Beyond New Buildings
+- URL: https://muchakova.com/blog/chl-97g-zdds-otvad-novite-sgradi.html · English: https://muchakova.com/en/blog/chl-97g-zdds-otvad-novite-sgradi.html
+- Date: 2026-12-14
+- Topics: Bulgarian VAT Act Article 97g beyond new buildings: adjoining land and regulated land plots (UPI), right to build and land in exchange for compensation (barter, Article 130), the building permit as the decisive moment under Article 45(2), threshold and advance payments in 2026 (Article 168v(8)), deposits for identified and unidentified units, transfers to companies, in-kind contributions, right of use instead of ownership
 
 ### Новият чл. 97г от ЗДДС: Ти флипваш на зелено, а НАП те съблича по гащи / The New Article 97g of the VAT Act: You Flip Off-Plan, the NRA Strips You Down to Your Underpants
 - URL: https://muchakova.com/blog/chl-97g-zdds-flip-na-zeleno.html · English: https://muchakova.com/en/blog/chl-97g-zdds-flip-na-zeleno.html
